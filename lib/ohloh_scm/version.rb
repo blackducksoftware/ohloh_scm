@@ -2,7 +2,7 @@
 
 module OhlohScm
   module Version
-    STRING = '5.0.0'
+    STRING = '5.0.1'
     GIT = '2.34.1'
     SVN = '1.14.1'
     CVSNT = '1.12.13'
